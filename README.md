@@ -1,60 +1,70 @@
-<!-- Profile README | Modern & Clean -->
+<h1 align="center">Merhaba, ben Yağız Kaan Şaklu 👋</h1>
 
-<img align="right" width="160" src="https://github.com/yagizkaansaklu.png" alt="Yağız Kaan Şaklu" />
+<p align="center">
+  <strong>Sade, hızlı ve düşük kaynak tüketimli masaüstü uygulamaları & modern web arayüzleri geliştiriyorum.</strong>
+</p>
 
-# 👋 Merhaba, ben **Yağız Kaan Şaklu**
-
-🚀 Software Developer  
-📍 Türkiye  
-🎯 Mobil, Web ve Açık Kaynak odaklı geliştirici
-
----
-
-## 🧠 Hakkımda
-
-Yazılım geliştirmeye tutkuyla bağlı, modern teknolojilerle üretmeyi seven bir geliştiriciyim.  
-Kod yazmayı sadece bir iş değil, **problem çözme sanatı** olarak görüyorum.
-
-- 📱 Mobil uygulama geliştirme (özellikle Flutter)
-- 🌐 Web teknolojileri
-- 🔐 Güvenlik & yardımcı araçlar
-- 🛠️ Açık kaynak projeler
-- 📚 Sürekli öğrenme ve kendini geliştirme
-
-> Temiz kod, sürdürülebilir mimari ve kullanıcı odaklı çözümler benim için öncelik.
+<p align="center">
+  <a href="https://yagizkaansakluxyz/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-09080f?style=for-the-badge&logo=vercel&logoColor=a855f7" alt="Portfolio" />
+  </a>
+  <a href="mailto:yagizkaansaklu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-09080f?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="Email" />
+  </a>
+  <a href="https://github.com/yagizkaansaklu?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Projeler-09080f?style=for-the-badge&logo=github&logoColor=a855f7" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Kullandığım Teknolojiler
+### 👨‍💻 Hakkımda
 
-### 💻 Diller & Frameworkler
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+Gereksiz karmaşadan, ağır bağımlılıklardan ve telemetriden uzak; doğrudan amaca hizmet eden, şeffaf ve açık kaynak yazılımlar üretmeye odaklanıyorum.
 
-### 🌐 Web & Backend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat&logo=ejs&logoColor=black)
-
-## ➡️ Tüm projelerimi görmek için:  
-🔗 https://github.com/yagizkaansaklu?tab=repositories
-
----
-
-## 🌐 Bana Ulaş
-
-- 📺 **YouTube:** https://www.youtube.com/@relinex
-- 📸 **Instagram:** https://instagram.com/yagizkaansaklu
+```json
+{
+  "isim": "Yağız Kaan Şaklu",
+  "odak": ["Masaüstü Uygulamaları", "Web Arayüzleri", "Hafif Sistem Araçları"],
+  "aktif_projeler": ["FinanceTracker", "Lenos Launcher", "ytmusic-rs"],
+  "ilkeler": {
+    "gereksiz_yuk": false,
+    "telemetri": false,
+    "acik_kaynak": true
+  }
+}
+```
 
 ---
 
-## 👀 Profil Ziyaretleri
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=yagizkaansaklu.yagizkaansaklu)
+### 🚀 Öne Çıkan Projeler
+
+| Proje | Açıklama | Teknolojiler | Bağlantılar |
+| :--- | :--- | :--- | :--- |
+| **FinanceTracker** | Windows 10/11 için ~17 MB RAM tüketen, sıfır harici paketli canlı döviz, altın ve gümüş takip aracı. Acrylic Blur, `Win+D` korumalı masaüstü sabitleme ve SHA-256 doğrulamalı otomatik güncelleyici içerir. | `Python` `Windows API` `PyInstaller` `Inno Setup` | [Repo](https://github.com/yagizkaansaklu/FinanceTracker) · [Website](https://yagizkaansaklu.github.io/FinanceTracker/) · [İndir](https://github.com/yagizkaansaklu/FinanceTracker/releases/latest) |
+| **Lenos Launcher** | Tek dosya halinde hızlı açılan modern Minecraft başlatıcısı. Vanilla, Fabric, Forge, NeoForge ve OptiFine desteği, entegre Modrinth mağazası, otomatik Java kurulumu ve skin destekli offline multiplayer sunar. | `Rust` `egui` `Tokio` `Modrinth API` | [Repo](https://github.com/yagizkaansaklu/lenos-launcher) · [Website](https://yagizkaansaklu.github.io/lenos-launcher/) · [İndir](https://github.com/yagizkaansaklu/lenos-launcher/releases/latest) |
 
 ---
 
-⭐ Profilimi faydalı bulduysan projelere yıldız atmayı unutma!
+### 🛠️ Kullandığım Teknolojiler
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=rust,py,ts,js,html,css,react,nextjs,tailwind,git,githubactions,vscode" alt="Tech Stack" />
+</p>
+
+- **Masaüstü & Sistem:** Rust (`egui`/`eframe`, `tokio`), Python (Standart Kütüphane, Windows API), PyInstaller, Inno Setup
+- **Web & Arayüz:** HTML5, Modern CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- **Araçlar & Dağıtım:** Git, GitHub Actions, GitHub Pages, SHA-256 Release Doğrulama
+
+---
+
+### 📊 GitHub İstatistikleri
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yagizkaansaklu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09080f&title_color=a855f7&icon_color=a855f7" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yagizkaansaklu&layout=compact&theme=tokyonight&hide_border=true&bg_color=09080f&title_color=a855f7" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yagizkaansaklu&theme=tokyonight&hide_border=true&background=09080f&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" alt="GitHub Streak" />
+</p>
